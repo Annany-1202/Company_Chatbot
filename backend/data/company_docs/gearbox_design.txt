@@ -1,0 +1,172 @@
+GEARBOX DESIGN SPECIFICATION - GB-3200 SERIES
+===============================================
+
+DOCUMENT: Engineering Specification ES-GB3200-R5
+DEPARTMENT: Transmission Engineering Division
+REVISION: 5.1
+DATE: 2025-03-20
+CLASSIFICATION: Internal Use Only
+
+1. INTRODUCTION
+---------------
+
+The GB-3200 series is a 6-speed automated manual transmission designed for
+medium-duty commercial vehicles in the 16,000-33,000 lb GVWR class. This
+document covers the design parameters, material specifications, and testing
+requirements for all GB-3200 variants.
+
+Variants:
+- GB-3200A: Standard duty, max input torque 750 ft-lbs
+- GB-3200B: Heavy duty, max input torque 1,000 ft-lbs
+- GB-3200E: Electric hybrid compatible, max input torque 850 ft-lbs
+
+2. GEAR RATIOS
+--------------
+
+Gear    | GB-3200A  | GB-3200B  | GB-3200E
+1st     | 6.32      | 7.05      | 5.98
+2nd     | 3.78      | 4.12      | 3.65
+3rd     | 2.28      | 2.49      | 2.15
+4th     | 1.45      | 1.58      | 1.38
+5th     | 1.00      | 1.00      | 1.00
+6th     | 0.78      | 0.73      | 0.82
+Reverse | 5.95      | 6.64      | 5.60
+
+3. MATERIAL SPECIFICATIONS
+---------------------------
+
+Input Shaft:
+- Material: AISI 4320 carburized alloy steel
+- Surface Hardness: 58-62 HRC
+- Core Hardness: 30-40 HRC
+- Surface Finish: 16 Ra or better
+
+Countershaft Gears:
+- Material: AISI 8620 alloy steel
+- Heat Treatment: Carburized, hardened, ground
+- Tooth Profile: Modified involute, tip relief 0.0008 inches
+- Surface Finish: 8 Ra or better
+
+Synchronizer Rings:
+- Material: Phosphor bronze CDA 544
+- Cone Angle: 7 degrees
+- Minimum Friction Coefficient: 0.10
+
+Housing:
+- Material: Aluminum alloy A356-T6
+- Wall Thickness (minimum): 8 mm
+- Surface Treatment: Hard anodized per MIL-A-8625 Type III
+
+4. BEARING SPECIFICATIONS
+--------------------------
+
+Location                    | Bearing Type           | Part Number
+Input Shaft Front           | Angular contact ball   | BRG-3200-01
+Input Shaft Rear            | Cylindrical roller     | BRG-3200-02
+Countershaft Front          | Tapered roller         | BRG-3200-03
+Countershaft Rear           | Tapered roller         | BRG-3200-04
+Output Shaft Front          | Deep groove ball       | BRG-3200-05
+Output Shaft Rear           | Tapered roller         | BRG-3200-06
+
+Bearing Preload Requirements:
+- Input shaft: 0.001-0.003 inches
+- Countershaft: 0.0005-0.002 inches
+- Output shaft: 0.001-0.004 inches
+
+5. LUBRICATION SYSTEM
+----------------------
+
+Type: Splash lubrication with supplemental pump
+Oil Pump: Internal gear, 4.5 GPM at 2000 RPM
+Oil Capacity: 4.2 quarts (4.0 liters)
+Recommended Oil: SAE 50 or SAE 75W-90 synthetic
+Oil Change Interval: 60,000 miles (100,000 km)
+Oil Temperature Limit: 275°F (135°C) continuous, 300°F (149°C) peak
+Oil Cooler: External plate-type, 15,000 BTU/hr capacity
+
+Approved Lubricants:
+- Castrol Syntrans Multivehicle 75W-90
+- Mobil Delvac Synthetic Gear Oil 75W-90
+- Shell Spirax S5 ATE 75W-90
+
+6. SHIFT MECHANISM
+-------------------
+
+Type: Electro-pneumatic with electronic control unit (ECU)
+Shift Time: Less than 200 milliseconds (2-3 upshift)
+Actuator: Dual-acting pneumatic cylinder, 120 PSI supply
+Position Sensor: Contactless rotary encoder, 12-bit resolution
+ECU: 32-bit ARM Cortex-M4, CAN 2.0B interface
+
+Shift Quality Parameters:
+- Torque interrupt: Less than 150 ms
+- Speed synchronization accuracy: +/- 20 RPM
+- Engagement force limit: 400 N
+
+7. TESTING REQUIREMENTS
+------------------------
+
+7.1 Endurance Testing
+Duration: 500,000 equivalent miles
+Load Profile: Per SAE J2807 duty cycle
+Temperature: Ambient 0°F to 120°F (-18°C to 49°C)
+
+7.2 Shift Quality Testing
+Test Cycles: 1,000,000 shifts minimum
+Pass Criteria: No degradation exceeding 10% from baseline
+
+7.3 Noise Testing
+Maximum Gear Whine: 78 dBA at 1 meter
+Maximum Rattle: 72 dBA during coast conditions
+
+7.4 Efficiency Testing
+Minimum efficiency at rated load:
+- Direct gear (5th): 97.5%
+- Overdrive (6th): 96.8%
+- Lower gears: 95.0%
+
+8. ELECTRONIC CONTROL
+---------------------
+
+The GB-3200 ECU interfaces with the engine control module (ECM) and vehicle
+body controller via CAN bus. The following parameters are monitored:
+
+- Input shaft speed
+- Output shaft speed
+- Gear position
+- Oil temperature
+- Oil pressure
+- Shift actuator position
+- Clutch position
+- Vehicle speed
+- Engine torque request
+
+Diagnostic Trouble Codes (DTCs):
+- P0700: Transmission control system malfunction
+- P0715: Input shaft speed sensor circuit
+- P0720: Output shaft speed sensor circuit
+- P0730: Incorrect gear ratio
+- P0750: Shift solenoid A malfunction
+- P0755: Shift solenoid B malfunction
+- P0780: Shift malfunction
+- P0795: Oil pressure sensor circuit
+
+9. PART NUMBERS
+---------------
+
+Component                   | Part Number
+Complete Gearbox (A)        | GB-3200A-ASSY
+Complete Gearbox (B)        | GB-3200B-ASSY
+Complete Gearbox (E)        | GB-3200E-ASSY
+Input Shaft Assembly        | IS-3200-ASSY
+Countershaft Assembly       | CS-3200-ASSY
+Output Shaft Assembly       | OS-3200-ASSY
+Synchronizer Kit (1-2)      | SYN-3200-12
+Synchronizer Kit (3-4)      | SYN-3200-34
+Synchronizer Kit (5-6)      | SYN-3200-56
+ECU Module                  | ECU-3200-V4
+Shift Actuator              | ACT-3200-DP
+Oil Pump Assembly           | OP-3200-INT
+Housing (front)             | HSG-3200-F
+Housing (rear)              | HSG-3200-R
+Gasket Set                  | GKT-3200-SET

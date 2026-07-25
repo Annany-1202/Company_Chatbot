@@ -1,0 +1,119 @@
+AXLE ASSEMBLY MANUAL - MODEL AX-7500 SERIES
+=============================================
+
+DOCUMENT: Technical Manual TM-AX7500-R3
+DEPARTMENT: Powertrain Engineering
+REVISION: 3.2
+DATE: 2025-01-15
+CLASSIFICATION: Internal Use Only
+
+1. OVERVIEW
+-----------
+
+The AX-7500 series axle assembly is designed for heavy-duty commercial vehicles
+with gross vehicle weight ratings (GVWR) between 26,000 and 52,000 pounds. This
+manual covers assembly procedures, torque specifications, lubrication requirements,
+and inspection criteria.
+
+The AX-7500 is available in three configurations:
+- AX-7500S: Single reduction, ratio 4.11:1
+- AX-7500T: Tandem drive, ratio 3.73:1
+- AX-7500H: Hub reduction, ratio 5.29:1
+
+2. SPECIFICATIONS
+-----------------
+
+Axle Housing Material: Cast steel ASTM A536 Grade 80-55-06
+Differential Type: Hypoid gear, full-floating
+Bearing Type: Timken SET-401 tapered roller bearings
+Ring Gear Diameter: 15.75 inches (400 mm)
+Pinion Shaft Diameter: 2.25 inches (57.15 mm)
+Weight (dry): 1,150 lbs (522 kg)
+Oil Capacity: 7.5 quarts (7.1 liters)
+Recommended Lubricant: SAE 85W-140 GL-5
+
+3. TORQUE SPECIFICATIONS
+------------------------
+
+Component                          | Torque (ft-lbs) | Torque (Nm)
+Ring Gear Bolts                    | 180-200          | 244-271
+Bearing Cap Bolts                  | 220-240          | 298-325
+Pinion Nut                         | 600-700          | 813-949
+Wheel Hub Nuts                     | 450-500          | 610-678
+Axle Housing Cover Bolts           | 35-45            | 47-61
+Differential Cross Pin Lock Bolt   | 15-25            | 20-34
+Brake Caliper Mounting Bolts       | 150-170          | 203-230
+
+4. ASSEMBLY PROCEDURE
+---------------------
+
+Step 1: Ring and Pinion Installation
+
+a) Clean all surfaces with approved solvent P/N CLN-4400.
+b) Install pinion bearing cups using driver tool SET P/N T-8891.
+c) Install pinion with spacer. Measure preload: 15-35 in-lbs (1.7-4.0 Nm) for
+   new bearings, 10-20 in-lbs (1.1-2.3 Nm) for used bearings.
+d) Apply Loctite 271 to ring gear bolts. Torque in star pattern to 180-200 ft-lbs.
+e) Set backlash to 0.008-0.012 inches (0.20-0.30 mm).
+f) Check gear contact pattern using marking compound P/N MC-2200.
+
+Step 2: Differential Assembly
+
+a) Install spider gears and cross pin.
+b) Measure side gear end play: 0.001-0.006 inches (0.025-0.152 mm).
+c) Install differential case into housing.
+d) Adjust bearing preload using adjusting rings.
+e) Verify backlash at four points on ring gear. Maximum variation: 0.002 inches.
+
+Step 3: Axle Shaft Installation
+
+a) Inspect axle shaft splines. Maximum wear: 0.003 inches per side.
+b) Apply anti-seize compound P/N AS-700 to splines.
+c) Install axle shafts. Verify full engagement.
+d) Install hub assemblies. Torque wheel nuts to 450-500 ft-lbs.
+
+5. LUBRICATION SCHEDULE
+------------------------
+
+Initial Fill: SAE 85W-140 GL-5 synthetic gear oil
+First Change: 5,000 miles (8,000 km)
+Subsequent Changes: Every 50,000 miles (80,000 km) or annually
+Severe Duty: Every 25,000 miles (40,000 km) or 6 months
+
+Approved Lubricants:
+- Mobilube HD 85W-140
+- Shell Spirax S6 AXME 85W-140
+- Castrol Syntrax Limited Slip 85W-140
+
+6. TROUBLESHOOTING
+-------------------
+
+Symptom: Excessive noise during turns
+Cause: Worn spider gears or incorrect backlash
+Solution: Inspect differential, replace if side gear end play exceeds 0.010 inches
+
+Symptom: Oil leak at pinion seal
+Cause: Worn pinion seal or excessive pinion endplay
+Solution: Replace seal P/N PS-7500. If endplay exceeds 0.003 inches, replace bearings.
+
+Symptom: Vibration at highway speeds
+Cause: Driveshaft imbalance or worn U-joints
+Solution: Check driveshaft runout. Maximum allowable: 0.010 inches TIR.
+
+7. PART NUMBERS REFERENCE
+--------------------------
+
+Component                   | Part Number
+Ring Gear (4.11)            | RG-7500-411
+Ring Gear (3.73)            | RG-7500-373
+Ring Gear (5.29)            | RG-7500-529
+Pinion Gear (4.11)          | PG-7500-411
+Differential Case           | DC-7500-A
+Spider Gear Kit             | SGK-7500
+Bearing Kit                 | BK-7500-SET
+Pinion Seal                 | PS-7500
+Axle Shaft (left)           | AS-7500-L
+Axle Shaft (right)          | AS-7500-R
+Cover Gasket                | CG-7500
+Adjusting Ring (left)       | AR-7500-L
+Adjusting Ring (right)      | AR-7500-R

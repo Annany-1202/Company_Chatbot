@@ -1,0 +1,169 @@
+PRODUCT SPECIFICATIONS CATALOG - 2025 EDITION
+==============================================
+
+DOCUMENT: Product Catalog PC-2025
+DEPARTMENT: Product Engineering
+DATE: 2025-06-01
+CLASSIFICATION: Internal Use Only
+
+1. HEAVY-DUTY BRAKE SYSTEM - BRK-9000
+---------------------------------------
+
+Application: Class 7-8 trucks, 26,000-80,000 lb GVWR
+Type: Air disc brake, dual-piston caliper
+
+Performance Specifications:
+- Maximum Braking Torque: 45,000 ft-lbs (61,000 Nm)
+- Rotor Diameter: 17 inches (432 mm)
+- Rotor Thickness: 1.77 inches (45 mm) new, 1.57 inches (40 mm) minimum
+- Pad Area: 128 sq inches (826 sq cm) per caliper
+- Weight: 125 lbs (56.7 kg) per assembly
+- Operating Temperature Range: -40°F to 1,400°F (-40°C to 760°C)
+
+Material Specifications:
+- Rotor: Gray iron FC250, centrifugally cast
+- Caliper: Ductile iron ASTM A536 80-55-06
+- Pads: Semi-metallic compound BRK-PAD-9000
+- Dust Shield: Stainless steel 304L
+
+Maintenance Schedule:
+- Pad Inspection: Every 30,000 miles
+- Rotor Measurement: Every 60,000 miles
+- Caliper Overhaul: Every 300,000 miles
+
+Part Numbers:
+- Complete Assembly (left): BRK-9000-L
+- Complete Assembly (right): BRK-9000-R
+- Pad Kit: BRK-PAD-9000-KIT
+- Rotor: BRK-ROT-9000
+- Caliper Rebuild Kit: BRK-CAL-9000-RBK
+
+2. ELECTRIC POWER STEERING - EPS-4500
+---------------------------------------
+
+Application: Medium-duty trucks, 14,000-26,000 lb GVWR
+Type: Column-mounted electric power steering
+
+Specifications:
+- Maximum Assist Torque: 85 Nm
+- Motor Type: Brushless DC, 12V
+- Motor Power: 600 W peak
+- Current Draw: 80A maximum
+- Steering Ratio: 18.5:1
+- Lock-to-Lock Turns: 4.2
+- Column Tilt Range: 0-30 degrees
+- Column Telescope Range: 60 mm
+- Weight: 32 lbs (14.5 kg)
+- CAN Protocol: SAE J1939
+
+Features:
+- Variable speed-sensitive assist
+- Active return-to-center
+- Lane keeping assist compatible
+- Diagnostic via CAN bus
+- Fail-safe manual steering mode
+
+ECU Diagnostics:
+- DTC U0100: Lost communication with ECM
+- DTC C0545: Steering angle sensor malfunction
+- DTC C0550: ECU internal fault
+- DTC C0560: Motor over-temperature
+- DTC C0570: Torque sensor calibration lost
+
+Part Numbers:
+- Complete Column Assembly: EPS-4500-ASSY
+- ECU Module: EPS-4500-ECU
+- Motor Assembly: EPS-4500-MOT
+- Torque Sensor: EPS-4500-TS
+- Wiring Harness: EPS-4500-WH
+
+3. SUSPENSION AIR SPRING - SAS-6700
+-------------------------------------
+
+Application: Coach and transit buses, trailer air suspensions
+Type: Rolling lobe air spring
+
+Specifications:
+- Design Height: 12.5 inches (317 mm)
+- Compressed Height: 6.8 inches (173 mm)
+- Extended Height: 18.0 inches (457 mm)
+- Maximum Load: 19,500 lbs (8,845 kg) at 100 PSI
+- Spring Rate at Design Height: 580 lbs/inch at 80 PSI
+- Effective Area: 195 sq inches (1,258 sq cm) at design height
+- Burst Pressure: 200 PSI minimum
+- Operating Temperature: -40°F to 180°F (-40°C to 82°C)
+- Life Expectancy: 500,000 miles minimum
+
+Material Specifications:
+- Bladder: 2-ply nylon reinforced rubber, chloroprene
+- Top Plate: Steel SAE 1018, zinc plated
+- Piston: Aluminum alloy 6061-T6, hard anodized
+- Bumper: Polyurethane, 60 Shore A durometer
+
+Testing Requirements:
+- Fatigue: 2,000,000 cycles at rated load
+- Burst: 3x rated pressure at maximum temperature
+- Ozone Resistance: 100 pphm, 72 hours, no cracking
+- Salt Spray: 500 hours per ASTM B117
+
+Part Numbers:
+- Air Spring Complete: SAS-6700-ASSY
+- Bladder Only: SAS-6700-BLD
+- Top Plate: SAS-6700-TP
+- Piston: SAS-6700-PST
+- Bumper: SAS-6700-BMP
+- Height Sensor: SAS-6700-HS
+
+4. TURBOCHARGER - TC-2200
+--------------------------
+
+Application: Diesel engines 6-13 liter displacement
+Type: Variable geometry turbocharger (VGT)
+
+Specifications:
+- Compressor Wheel: 72 mm inducer, 102 mm exducer
+- Turbine Wheel: 76 mm, Inconel 713C
+- Maximum Boost Pressure: 45 PSI (3.1 bar)
+- Maximum Turbine Inlet Temperature: 1,650°F (900°C)
+- Maximum Shaft Speed: 145,000 RPM
+- VGT Actuator: Electronic, 24V DC
+- Weight: 42 lbs (19 kg)
+- Bearing Type: Semi-floating journal
+- Oil Flow Requirement: 1.5 GPM at 40 PSI minimum
+
+Performance Map:
+- Peak Efficiency: 78% compressor, 82% turbine
+- Surge Line: 2.8 lb/min at 2.0 pressure ratio
+- Choke Line: 38 lb/min at 1.5 pressure ratio
+
+VGT Control:
+- Actuator Type: Rotary electric, 0-100% travel
+- Response Time: Less than 200 ms (10-90%)
+- Position Feedback: PWM signal, 100-900 Hz
+- CAN Interface: SAE J1939, SPN 1437
+
+Maintenance:
+- Oil Change: Follow engine manufacturer interval
+- Inspection: Every 100,000 miles - check for shaft play
+- Maximum Radial Shaft Play: 0.003 inches
+- Maximum Axial Shaft Play: 0.002 inches
+
+Part Numbers:
+- Complete Turbocharger: TC-2200-ASSY
+- CHRA (core): TC-2200-CHRA
+- VGT Actuator: TC-2200-ACT
+- Compressor Housing: TC-2200-CH
+- Turbine Housing: TC-2200-TH
+- Bearing Kit: TC-2200-BRG
+- Gasket Kit: TC-2200-GKT
+
+5. COMPARISON TABLE - ALL PRODUCTS
+-----------------------------------
+
+Product     | Weight    | Max Load/Torque    | Operating Temp       | Service Interval
+BRK-9000    | 125 lbs   | 45,000 ft-lbs      | -40 to 1,400°F       | 30,000 mi pads
+EPS-4500    | 32 lbs    | 85 Nm assist        | -40 to 185°F         | Lifetime
+SAS-6700    | 45 lbs    | 19,500 lbs          | -40 to 180°F         | 500,000 mi
+TC-2200     | 42 lbs    | 45 PSI boost        | -40 to 1,650°F       | 100,000 mi inspect
+AX-7500     | 1,150 lbs | 52,000 lb GVWR      | -20 to 250°F         | 50,000 mi oil
+GB-3200     | 380 lbs   | 1,000 ft-lbs input  | -20 to 275°F         | 60,000 mi oil

@@ -1,0 +1,12 @@
+1. You need 2 terminals for this. Backend and Frontend.
+
+RUN BACKEND
+
+2. Activate the venv "enterprise_RAG_venv".
+3. Go into the backend directory.
+4. Run the command `python main.py` in the venv activated terminal.
+
+RUN Frontend
+
+5. Open terminal in the frontend directory.
+6. Run the command `npm start`
